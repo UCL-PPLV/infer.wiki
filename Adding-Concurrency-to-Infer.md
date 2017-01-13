@@ -1,4 +1,4 @@
-# Adding Concurrency To Infer
+# Adding Concurrency to Infer
 
 ## Summary of the meetings and discussions
 
