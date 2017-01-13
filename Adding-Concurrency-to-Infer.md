@@ -1,6 +1,4 @@
-# Adding Concurrency to Infer
-
-## Summary of the meetings and discussions
+## Summaries of the meetings and discussions
 
 * 13/01/2017, Nikos and Ilya, [on implementation of permission analyser](...).
 
