@@ -1,6 +1,7 @@
 # Adding Concurrency To Infer
 
-## Summary of the meetings
+## Summary of the meetings and discussions
 
-* [Discussion on 11/01/17](..)
-* [Nikos and Ilya, 13/01/17](...)
+* 13/01/2017, Nikos and Ilya [On implementation of permission analyser](...)
+
+* 11/01/2017, All + FB team [On Reentrancy](Discussion-at-FB-on-11-01-17)
